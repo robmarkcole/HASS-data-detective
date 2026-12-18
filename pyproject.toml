@@ -14,7 +14,7 @@ requires-python = ">=3.12,<3.13"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [
-    { name = "Robin Cole", email = "robmarkcole@gmail.com" },
+    { name = "Robin Cole", email = "11855322+robmarkcole@users.noreply.github.com" },
 ]
 keywords = ["home", "automation"]
 classifiers = [
